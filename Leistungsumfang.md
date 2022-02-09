@@ -1,0 +1,30 @@
+## Was kann das Programmsystem immer noch nicht?
+- Zur hohen Schule im Gesundheitswesen gehört in Deutschland die elektronische Gesundheitskarte (eGK). Leider ist es mir bis heute nicht gelungen, die Karten der AOK zu lesen.
+- Wegen Mangel an Zeitüberfluss habe ich Praxisverwaltung für Physiotherapiepraxen (Einleitung)es bis jetzt noch nicht geschafft, das System von "Frames" auf "Resonsive" umzustellen. Als ich mit der Arbeit anfing, gab es gerade ein Jahr das IPhone und das war mir zu teuer ...
+- Es gibt keine kalendergestützte Terminverwaltung! Dazu gibt es heute gute web-basierte Lösungen (Doctolib usw.)
+- Viele Zeilen sind uralt und entsprechen nicht den heutigen Programmierstil. Pardon, bitte verbessert es :-)
+- Bei der Nutzung fällt sicher noch viel auf ...
+
+## Was kann es denn nun?
+Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie und hat sich natürlich an deren Bedürfnissen orientiert, es ist also "Nutzergetrieben" entwickelt worden. Folgende Aufgaben werden unterstützt:
+- Allgemein
+  - Verwaltung von Patientendaten (Einlesen der eGK bei gesetzlich Versicherten. E-Mail an den Patienten)
+  - Verwalten der Rezeptdaten 
+  - Verwalten von Daten der Krankenkassen auf der Basis der Kostenträgerdateien des GKV-Spitzenverbandes (siehe https://www.gkv-datenaustausch.de)
+  - Verwaltung der bundeseinheitlichen (Behandlungs-) Positionen nach Maßgabe des GKV-Spitzenverbandes
+  - Personalverwaltung (Mitarbeiter)
+   - Abrechnung auf Provisionsbasis
+   - Umsatzergebnisse pro Mitarbeiter/für die gesamte Praxis
+  - Ärzteveraltung
+  - Buchhaltung mit Kontenplan
+- Philosopie: "Der Browser ist die Schnittstelle", alle Funktionen über Browser gesteuert (winzige Ausnahme: eGK lesen, aber die gelesenen Daten sind sofort im Browser abrufbar)
+- Besonderheiten
+  - Elektronische Patientenakte, Ausgabe der Daten auf einem Tablet direkt beim Behandler
+    - Erstellung von Behandlungsverträgen, Einscannen und Ablage der vom Patienten unterschriebenen Fassung
+    - Verwaltung von .jpg und .odt Files pro Rezept und/oder Patient
+    - Einscannen des Rezeptes 
+    - Fotografieren von Rezepten und sonstigen Unterlagen auch mit Smartphone/Tablet möglich
+  - Rechnung kann auch per Mail gesendet werden (bei nicht gesetzlich Versicherten)
+  - Behandlungsverträge per E-Mail zustellbar
+  - Alle relvanten Patientenunterlagen (Behandlungsvertrag, Rechnung, Zuzahlungsquittung usw.) werden über Browser erstellt.
+  - Hochladen von Rezepten eines bekannten Web-Servers, falls die Praxis ein Interangebot hat

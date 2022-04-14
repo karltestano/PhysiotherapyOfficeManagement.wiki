@@ -32,3 +32,5 @@ Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie
   - Hochladen von Rezepten eines bekannten Web-Servers, falls die Praxis ein Interangebot hat. Damit ein Angebot für Patienten,
     ihr Rezept mit dem Smartphone zu fotografieren und hochzuladen. Vorteil: Diese Rezept können sehr schnell erfasst werden,
     falls zbarimg dann PDF17 lesen könnte, könnten sie noch automatisch angelegt werden.
+    Es kann ein beliebiger Web-Server bei jedem Provider im Internet genutzt werden. Voraussetzungen: ssh-Zugang, Erlaubnis
+    zum Ausführen von php-Scripts.

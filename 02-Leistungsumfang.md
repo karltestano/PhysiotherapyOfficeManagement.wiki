@@ -20,7 +20,7 @@ Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie
   - Buchhaltung mit Kontenplan
 - Philosopie: "Der Browser ist die Schnittstelle", alle Funktionen über Browser gesteuert (winzige Ausnahme: eGK lesen, aber die gelesenen Daten sind sofort im Browser abrufbar)
 - Besonderheiten
-  - Elektronische Patientenakte, Ausgabe der Daten auf einem Tablet direkt beim Behandler
+  - Elektronische Patientenakte, Ausgabe der Patienten-Notizen auf einem Tablet direkt beim Behandler
     - Erstellung von Behandlungsverträgen, Einscannen und Ablage der vom Patienten unterschriebenen Fassung
     - Verwaltung von .jpg und .odt Files pro Rezept und/oder Patient
     - Einscannen des Rezeptes zur Vermeidung von Papierkopien
@@ -29,4 +29,6 @@ Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie
   - Rechnung kann auch per Mail gesendet werden (bei nicht gesetzlich Versicherten)
   - Behandlungsverträge per E-Mail zustellbar
   - Alle relvanten Patientenunterlagen (Behandlungsvertrag, Rechnung, Zuzahlungsquittung usw.) werden über Browser erstellt.
-  - Hochladen von Rezepten eines bekannten Web-Servers, falls die Praxis ein Interangebot hat
+  - Hochladen von Rezepten eines bekannten Web-Servers, falls die Praxis ein Interangebot hat. Damit ein Angebot für Patienten,
+    ihr Rezept mit dem Smartphone zu fotografieren und hochzuladen. Vorteil: Diese Rezept können sehr schnell erfasst werden,
+    falls zbarimg dann PDF17 lesen könnte, könnten sie noch automatisch angelegt werden.

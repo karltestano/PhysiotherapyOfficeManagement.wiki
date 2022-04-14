@@ -1,0 +1,1 @@
+![DB-Diagramm](https://github.com/karltestano/PhysiotherapyOfficeManagement/blob/main/Images/px.png)

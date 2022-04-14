@@ -43,6 +43,6 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
   - samba-client: https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer
 # Skalierung
 Da das LAMP-Prinzip zugrunde liegt, skaliert das System genau so, wie jeder LAMP-Server. Es kann lokal oder auf einem 
-V-Server oder Root-Server jedes beliebigen Providers verwendet werden. Es ist mandantenfähig. Alle AUsgabe werden 
+V-Server oder Root-Server jedes beliebigen Providers verwendet werden. Es ist mandantenfähig. Alle Ausgabe werden 
 ausschließlich über Browser erzeugt.
 

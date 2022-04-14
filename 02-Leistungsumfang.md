@@ -2,7 +2,7 @@
 - Zur hohen Schule im Gesundheitswesen gehört in Deutschland die elektronische Gesundheitskarte (eGK). Leider ist es mir bis heute nicht gelungen, die Karten der AOK zu lesen.
 - Wegen Mangel an Zeitüberfluss habe ich es bis jetzt noch nicht geschafft, das System von "Frames" auf "Responsive" umzustellen. Als ich mit der Arbeit anfing, gab es gerade ein Jahr das IPhone und das war mir zu teuer ...
 - Im Gegensatz zu anderen Projekten habe ich immer Wert auf die Anpassung und Integration von neuen nützlichen Funktionen gelegt, leider blieb dabei die Pflege aller Systemkomponenten etwas auf der Strecke. Ich bin eben im Moment allein und dann kann man nicht alles machen. Zum Glück ist aber quelloffene Software sehr nachhaltig und funktioniert lange ...
-- Es gibt keine kalendergestützte Terminverwaltung! Dazu gibt es heute gute web-basierte Lösungen (Doctolib usw.)
+- Es gibt keine kalendergestützte Terminverwaltung! Dazu gibt es heute gute web-basierte Lösungen (Doctolib, für die die zahlen möchten oder nur als Beispiel https://easyappointments.org/ usw.)
 - Viele Zeilen sind uralt und entsprechen nicht den heutigen Programmierstil. Pardon, bitte verbessert es :-)
 - Bei der Nutzung fällt sicher noch viel auf ...
 
@@ -23,8 +23,9 @@ Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie
   - Elektronische Patientenakte, Ausgabe der Daten auf einem Tablet direkt beim Behandler
     - Erstellung von Behandlungsverträgen, Einscannen und Ablage der vom Patienten unterschriebenen Fassung
     - Verwaltung von .jpg und .odt Files pro Rezept und/oder Patient
-    - Einscannen des Rezeptes 
+    - Einscannen des Rezeptes zur Vermeidung von Papierkopien
     - Fotografieren von Rezepten und sonstigen Unterlagen auch mit Smartphone/Tablet möglich
+    - Erfassen des PDF417 Codes auf den Rezepten und automatisches Anlegen dieser Rezepte (geht nur bei gesetzl. Versicherten)
   - Rechnung kann auch per Mail gesendet werden (bei nicht gesetzlich Versicherten)
   - Behandlungsverträge per E-Mail zustellbar
   - Alle relvanten Patientenunterlagen (Behandlungsvertrag, Rechnung, Zuzahlungsquittung usw.) werden über Browser erstellt.

@@ -31,3 +31,11 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
   - aqbanking/libchipcard
   - aqbanking/gwenhywfar
   - LudovicRousseau/PCSC
+
+- ZBar/ZBar (Diese Lösung würde ich bevorzugen, aber leider habe ich kein Programm zbarimg gefunden, 
+  dass den PDF417-Code lesen kann. In den Originalquellen steht, PDF417 sei nicht aktiviert, da der 
+  Code nicht vollständig sein, wie schade.)
+  
+- statt dessen: Apps benutzen, um PDF417 zu scannen und zum LAMP-Server zu Übertragen (nur Beispiele genannt)
+  - scanning: https://play.google.com/store/apps/details?id=com.camvision.qrcode.barcode.reader
+  - samba-client: https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer

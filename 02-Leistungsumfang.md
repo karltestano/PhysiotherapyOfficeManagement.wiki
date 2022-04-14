@@ -15,8 +15,12 @@ Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie
   - Verwaltung der bundeseinheitlichen (Behandlungs-) Positionen nach Maßgabe des GKV-Spitzenverbandes
   - Personalverwaltung (Mitarbeiter)
    - Abrechnung auf Provisionsbasis
+  - Statistiken
    - Umsatzergebnisse pro Mitarbeiter/für die gesamte Praxis
+   - Umsatz pro Arzt
+   - Umsatz pro Rezeptposition
   - Ärzteveraltung
+  - Kassenverwaltung einschließlich der "Sonderlocken" wie Beihilfe, Heilfürsorge usw.
   - Buchhaltung mit Kontenplan
 - Philosopie: "Der Browser ist die Schnittstelle", alle Funktionen über Browser gesteuert 
   (winzige Ausnahme: eGK lesen, dabei ist das Kartenlesegerät am Server angeschlossen. Ist es an einem
@@ -29,9 +33,11 @@ Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie
     - Einscannen des Rezeptes zur Vermeidung von Papierkopien
     - Fotografieren von Rezepten und sonstigen Unterlagen auch mit Smartphone/Tablet möglich
     - Erfassen des PDF417 Codes auf den Rezepten und automatisches Anlegen dieser Rezepte (geht nur bei gesetzl. Versicherten)
-  - Rechnung kann auch per Mail gesendet werden (bei nicht gesetzlich Versicherten, also den Selbstzahlern)
+  - Rechnung kann auch per Mail gesendet werden (sinnvoll bei nicht gesetzlich Versicherten, also den Selbstzahlern)
   - Behandlungsverträge per E-Mail zustellbar
-  - Alle relvanten Patientenunterlagen (Behandlungsvertrag, Rechnung, Zuzahlungsquittung usw.) werden über Browser erstellt.
+  - Alle relvanten Patientenunterlagen (Behandlungsvertrag, Rechnung usw.) werden über Browser erstellt.
+  - Berechung der Zuzahlungen für gesetzlich Versicherte, Ausgabe von Zuzahlungsquittung, Überwachung, ob Zuzahlung erfolgt ist.
+  - Prüfung der Rezepte nach aktueller Heilmittelrichtlinie, Markierung im Ampelsystem (grün: ok, gelb: Warnung, rot: nicht abzurechnen)
   - Hochladen von Rezepten eines bekannten Web-Servers, falls die Praxis ein Interangebot hat. Damit ein Angebot für Patienten,
     ihr Rezept mit dem Smartphone zu fotografieren und hochzuladen. Vorteil: Diese Rezept können sehr schnell erfasst werden,
     falls zbarimg dann PDF17 lesen könnte, könnten sie noch automatisch angelegt werden.

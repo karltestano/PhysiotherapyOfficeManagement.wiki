@@ -18,7 +18,9 @@ Das Programmsystem entstand mit Hilfe einer laufenden Praxis für Physiotherapie
    - Umsatzergebnisse pro Mitarbeiter/für die gesamte Praxis
   - Ärzteveraltung
   - Buchhaltung mit Kontenplan
-- Philosopie: "Der Browser ist die Schnittstelle", alle Funktionen über Browser gesteuert (winzige Ausnahme: eGK lesen, aber die gelesenen Daten sind sofort im Browser abrufbar)
+- Philosopie: "Der Browser ist die Schnittstelle", alle Funktionen über Browser gesteuert 
+  (winzige Ausnahme: eGK lesen, dabei ist das Kartenlesegerät am Server angeschlossen. Ist es an einem
+   Client angeschlossen, muss man die gelesenen Daten einmal hochladen. Danach sind die gelesenen Daten sofort im Browser abrufbar)
 - Besonderheiten
   - Elektronische Patientenakte, Ausgabe der Patienten-Notizen auf einem Tablet direkt beim Behandler
     - Ersterfassung der Patientendaten (bei gesetzlich Versicherten) mit der elektronischen Gesundheitskarte.

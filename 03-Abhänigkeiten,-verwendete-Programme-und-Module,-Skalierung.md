@@ -1,3 +1,4 @@
+# Abhänigkeiten
 Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler schon Module und Bausteine kreiert haben, die ich benutzen konnte:
 - Grundsystem (LAMP)
   - GNU/Linux (Debian, Ubuntu, Kubuntu ...) 
@@ -5,6 +6,7 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
   - PHP
   - MariaDB
 
+# Verwendete Programme und Module
 - Datenbank Interface
  - ADOdb/ADOdb Library for PHP
 
@@ -39,3 +41,8 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
 - statt dessen: Apps benutzen, um PDF417 zu scannen und zum LAMP-Server zu Übertragen (nur Beispiele genannt)
   - scanning: https://play.google.com/store/apps/details?id=com.camvision.qrcode.barcode.reader
   - samba-client: https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer
+# Skalierung
+Da das LAMP-Prinzip zugrunde liegt, skaliert das System genau so, wie jeder LAMP-Server. Es kann lokal oder auf einem 
+V-Server oder Root-Server jedes beliebigen Providers verwendet werden. Es ist mandantenfähig. Alle AUsgabe werden 
+ausschließlich über Browser erzeugt.
+

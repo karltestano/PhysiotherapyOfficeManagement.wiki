@@ -39,6 +39,10 @@ In der Programmdatei ist folgendes dokumentiert:
 &lt;/policymap&gt;
 </pre>
 
-Bitte insbesondere die Zeile mit `pattern="PDF"` auskommentieren
+Bitte insbesondere die Zeile mit `pattern="PDF"` in /etc/auskommentieren. nach all diesen Änderungen:
+
+`systemctl restart apache2`
+
+nicht vergessen!
 
 

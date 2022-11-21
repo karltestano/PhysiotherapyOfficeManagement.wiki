@@ -5,11 +5,11 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
   - Apache2
   - PHP
   - MariaDB
+  - Datenbank Interface
+    - ADOdb/ADOdb Library for PHP
+
 
 # Verwendete Programme und Module
-- Datenbank Interface
- - ADOdb/ADOdb Library for PHP
-
 - PHP Erweiterungen/Module
   - PHPMailer
   - jbs-newmedia/debuglib

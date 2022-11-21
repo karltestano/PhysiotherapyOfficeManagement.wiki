@@ -57,9 +57,6 @@ Alias /Praxis /var/www/Praxis
         AllowOverride None
         Order allow,deny
         allow from all
-        # Uncomment this directive is you want to see apache2's
-        # default start page (in /apache2-default) when you go to /
-        #RedirectMatch ^/$ /apache2-default/
     </Directory>
 
 Alias /phpmyadmin /usr/share/phpmyadmin
@@ -105,9 +102,6 @@ Alias /phpmyadmin /usr/share/phpmyadmin
         AllowOverride None
         Order allow,deny
         allow from all
-        # Uncomment this directive is you want to see apache2's
-        # default start page (in /apache2-default) when you go to /
-        #RedirectMatch ^/$ /apache2-default/
     </Directory>
 
     <FilesMatch "\.(cgi|shtml|phtml|php)$">

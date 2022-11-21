@@ -4,5 +4,5 @@ This program is only useful, if you are a physiotherapist in germany. Therefore 
 
 And excuse me, the the rest of the description in the wiki will be in german, due to the limited possibility of using the program in germany (i think). If you need support in english, leave a note ..
 
-Bitte lesen Sie weiter [Praxisverwaltung für Physiotherapiepraxen (Einleitung)](https://github.com/karltestano/PhysioPxAdmin/wiki/01-Praxisverwaltung-f%C3%BCr-Physiotherapiepraxen-(Einleitung))
+Bitte lesen Sie weiter [Praxisverwaltung für Physiotherapiepraxen (Einleitung)](https://github.com/karltestano/PhysiotherapyOfficeManagement/wiki/00-Welcome-to-the-PhysioPxAdmin-wiki!)
 

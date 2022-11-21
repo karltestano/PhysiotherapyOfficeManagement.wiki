@@ -14,24 +14,19 @@ Nach erfolgreicher Installation bitte das root-Passwort setzen:
 
 `# mysql -u root`
 
-`Welcome to the MariaDB monitor.  Commands end with ; or \g.`
-
-`Your MariaDB connection id is 147`
-
-`Server version: 10.6.7-MariaDB-2ubuntu1.1 Ubuntu 22.04`
-
-`Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.`
-
-`Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.`
-
-`MariaDB [(none)]>`
-
+<pre>
+Welcome to the MariaDB monitor.  Commands end with ; or \g.
+Your MariaDB connection id is 147
+Server version: 10.6.7-MariaDB-2ubuntu1.1 Ubuntu 22.04
+Copyright (c) 2000, 2018, Oracle, MariaDB Corporation Ab and others.
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+MariaDB [(none)]>
+</pre>
 Passwort mit folgenden Befehlen setzen:
-
-`MariaDB [(none)]>use mysql;`
-
-`MariaDB [(none)]>alter user ‘root@localhost’ identified by ‘new specific password’;`
-
+<pre>
+MariaDB [(none)]>use mysql;
+MariaDB [(none)]>alter user ‘root@localhost’ identified by ‘new specific password’;
+</pre>
 Bitte "new specific password" durch Ihr Lieblingspasswort ersetzen. Bei älteren DB-Versionen muss eventuell mit "update" gearbeitet werden.
 ## Schritt 2 PHPMyAdmin
 Durch

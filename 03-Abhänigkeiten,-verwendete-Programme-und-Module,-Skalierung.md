@@ -31,8 +31,12 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
 
 - Chip Card Erweiterungen/Module
   - aqbanking/libchipcard
+  - aqbanking/libchipcard-tools
   - aqbanking/gwenhywfar
-  - LudovicRousseau/PCSC
+  - LudovicRousseau/PCSC, PCSD-Tools
+
+- Chip-Card-Leser (meine persönliche Wahl, läuft auch mit Systemen andere Hersteller)
+  - Reinert SCT Cyberjack (Treiber im Betriebssystem-Repositiory)
 
 - ZBar/ZBar (Diese Lösung würde ich bevorzugen, aber leider habe ich kein Programm zbarimg gefunden, 
   dass den PDF417-Code lesen kann. In den Originalquellen steht, PDF417 sei nicht aktiviert, da der 

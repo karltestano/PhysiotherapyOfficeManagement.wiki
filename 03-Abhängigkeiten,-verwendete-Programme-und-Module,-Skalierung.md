@@ -13,7 +13,7 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
 - PHP Erweiterungen/Module
   - PHPMailer
   - jbs-newmedia/debuglib
-  - umidjons/pdf-thumbnail-php.md (https://gist.github.com/umidjons/11037635)
+  - umidjons/pdf-thumbnail-php.md (https://gist.github.com/umidjons/11037635 als Vorlage für genPDFThumb.php)
   - Darkflib/php-qrcode 
   - mikehaertl/phpwkhtmltopdf
   - Auth.php Julio César Carrascal Urquijo 

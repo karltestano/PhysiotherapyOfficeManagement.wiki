@@ -169,7 +169,7 @@ PX-Admin benutzt die ADO-DB Schnittstelle. Bedenken Sie, dass PX-Admin seit 2008
 
 Initiale Datenbank installieren:
 
-$ mysql -u root -p < px-admin-init-db.sql
+`$ mysql -u root -p < px-admin-init-db.sql`
 
 Zugang: 
 Benutzername: px_admin

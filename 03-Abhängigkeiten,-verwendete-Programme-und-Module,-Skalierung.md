@@ -11,13 +11,14 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
 
 # Verwendete Programme und Module
 - PHP Erweiterungen/Module
-  - PHPMailer
+  - libphp-adodb [X]
+  - PHPMailer (libphp-phpmailer) [X]
   - jbs-newmedia/debuglib
-  - umidjons/pdf-thumbnail-php.md (https://gist.github.com/umidjons/11037635 als Vorlage für genPDFThumb.php)
-  - Darkflib/php-qrcode 
+  - umidjons/pdf-thumbnail-php.md (https://gist.github.com/umidjons/11037635 als Vorlage für genPDFThumb.php) [X]
+  - Darkflib/php-qrcode
   - mikehaertl/phpwkhtmltopdf
-  - Auth.php Julio César Carrascal Urquijo 
-  - php-imagick ( + imagemagick-6-common)
+  - Auth.php Julio César Carrascal Urquijo (keine Quellcode mehr im Internet)
+  - php-imagick ( + imagemagick-6-common) [X]
 
 - Javascript Erweiterungen/Module
   - mozilla/pdf.js
@@ -31,13 +32,13 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
   - twbs/bootstrap
 
 - Chip Card Erweiterungen/Module
-  - aqbanking/libchipcard
-  - aqbanking/libchipcard-tools
-  - aqbanking/gwenhywfar
-  - LudovicRousseau/PCSC, PCSD-Tools
+  - aqbanking/libchipcard  [X]
+  - aqbanking/libchipcard-tools [X]
+  - aqbanking/gwenhywfar [X]
+  - LudovicRousseau/PCSC, PCSD-Tools [X]
 
 - Chip-Card-Leser (meine persönliche Wahl, läuft auch mit Systemen andere Hersteller)
-  - Reinert SCT Cyberjack (Treiber im Betriebssystem-Repositiory)
+  - Reinert SCT Cyberjack (Treiber im Betriebssystem-Repositiory) [X]
 
 - ZBar/ZBar (Diese Lösung würde ich bevorzugen, aber leider habe ich kein Programm zbarimg gefunden, 
   dass den PDF417-Code lesen kann. In den Originalquellen steht, PDF417 sei nicht aktiviert, da der 
@@ -46,6 +47,9 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
 - statt dessen: Apps benutzen, um PDF417 zu scannen und zum LAMP-Server zu Übertragen (nur Beispiele genannt)
   - scanning: https://play.google.com/store/apps/details?id=com.camvision.qrcode.barcode.reader
   - samba-client: https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer
+
+Hinweis:  [X] = noch extra installieren, alle anderen immer auf Aktualität prüfen.
+
 # Skalierung
 Da das LAMP-Prinzip zugrunde liegt, skaliert das System genau so, wie jeder LAMP-Server. Es kann lokal oder auf einem 
 V-Server oder Root-Server jedes beliebigen Providers verwendet werden. Es ist mandantenfähig. Alle Ausgabe werden 

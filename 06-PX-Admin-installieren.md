@@ -1,9 +1,10 @@
 Dazu aktuelles File in den Bereich ` /var/www ` entpacken.
 
+## Schritt 1 Apache2 konfigurieren
 Konfiguration für /etc/apache2/sites-avialable/px-admin-host-4443.conf
+
 <pre>
-<IfModule mod_ssl.c>
-        <VirtualHost _default_:4443>
+&lt;VirtualHost _default_:443&gt;
                 # Available loglevels: trace8, ..., trace1, debug, info, notice, warn,
                 # error, crit, alert, emerg.
                 # It is also possible to configure the loglevel for particular
@@ -34,11 +35,12 @@ Konfiguration für /etc/apache2/sites-avialable/px-admin-host-4443.conf
         SSLCipherSuite ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256:ECDHE-ECDSA-AES256-GCM-SHA384:ECDHE-RSA-AES256-GCM-SHA384:ECDHE-ECDSA-CHACHA20-POLY1305:ECDHE-RSA-CHACHA20-POLY1305:DHE-RSA-AES128-GCM-SHA256:DHE-RSA-AES256-GCM-SHA384
 #
 
-    SSLCertificateFile /etc/apache2/ssl/apache.pem         # set the path to your needs, in doubt use Let's Encrypt
+   SSLCertificateFile /etc/apache2/ssl/apache.pem
     SSLCertificateKeyFile /etc/apache2/ssl/apachekey.pem
     SSLCACertificateFile /etc/apache2/ssl/cacert.pem
     SSLCARevocationFile /etc/apache2/ssl/crl.pem
 
+    # 2019-06-15 untli 2019-06-16 RTFM !!!
     # This option must (!!) be placed here and not in the Directory-context, otherwise server will slow down
     #
     SSLVerifyClient      require
@@ -51,66 +53,80 @@ Konfiguration für /etc/apache2/sites-avialable/px-admin-host-4443.conf
 
 Alias /Praxis /var/www/Praxis
 
-    <Directory /var/www/Praxis>
+&lt;Directory /var/www/Praxis&gt;
         Options +FollowSymLinks +MultiViews +Indexes
         DirectoryIndex index.php
         AllowOverride None
         Order allow,deny
         allow from all
-    </Directory>
+        # Uncomment this directive is you want to see apache2's
+        # default start page (in /apache2-default) when you go to /
+        #RedirectMatch ^/$ /apache2-default/
+&lt;/Directory&gt;
 
 Alias /phpmyadmin /usr/share/phpmyadmin
 
-<Directory /usr/share/phpmyadmin>
+&lt;Directory /usr/share/phpmyadmin&gt;
         Options Indexes FollowSymLinks
         DirectoryIndex index.php
 
         # Authorize for setup
-        <Files setup.php>
+        &lt;Files setup.php&gt;
             # For Apache 1.3 and 2.0
-            <IfModule mod_auth.c>
+            &lt;IfModule mod_auth.c&gt;
                 AuthType Basic
                 AuthName "phpMyAdmin Setup"
                 AuthUserFile /etc/phpmyadmin/htpasswd.setup
-            </IfModule>
+            &lt;/IfModule&gt;
             # For Apache 2.2
-            <IfModule mod_authn_file.c>
+            &lt;IfModule mod_authn_file.c&gt;
                 AuthType Basic
                 AuthName "phpMyAdmin Setup"
                 AuthUserFile /etc/phpmyadmin/htpasswd.setup
-            </IfModule>
+            &lt;/IfModule&gt;
             Require valid-user
-        </Files>
-        <IfModule mod_php4.c>
+        &lt;/Files&gt;
+        &lt;IfModule mod_php4.c&gt;
                 AddType application/x-httpd-php .php
 
                 php_flag magic_quotes_gpc Off
                 php_flag track_vars On
                 php_flag register_globals Off
                 php_value include_path .
-        </IfModule>
-        <IfModule mod_php5.c>
+        &lt;/IfModule&gt;
+        &lt;IfModule mod_php5.c&gt;
                 AddType application/x-httpd-php .php
 
                 php_flag magic_quotes_gpc Off
                 php_flag track_vars On
                 php_flag register_globals Off
                 php_value include_path .
-        </IfModule>
+        &lt;/IfModule&gt;
+        SSLRequireSSL
+        SSLVerifyClient      require
+        SSLVerifyDepth       2
+        SSLOptions          +StrictRequire
+        SSLRequire           %{SSL_CLIENT_S_DN_O} eq "Biokinematik Praxis Huetterott" \
+                and %{SSL_CLIENT_I_DN_O} eq "Biokinematik Praxis Huetterott" \
+                and %{SSL_CLIENT_S_DN_OU} eq "Biokinematik" \
+                and %{SSL_CLIENT_I_DN_OU} eq "Biokinematik"
 
         Options -Indexes +FollowSymLinks +MultiViews
         AllowOverride None
         Order allow,deny
         allow from all
-    </Directory>
+        # Uncomment this directive is you want to see apache2's
+        # default start page (in /apache2-default) when you go to /
+        #RedirectMatch ^/$ /apache2-default/
+&lt;/Directory&gt;
 
-    <FilesMatch "\.(cgi|shtml|phtml|php)$">
-                     SSLOptions +StdEnvVars
-    </FilesMatch>
+&lt;FilesMatch "\.(cgi|shtml|phtml|php)$"&gt;
+                                SSLOptions +StdEnvVars
+&lt;/FilesMatch&gt;
 
-    <Directory /usr/lib/cgi-bin>
-                     SSLOptions +StdEnvVars
-    </Directory>
+&lt;Directory /usr/lib/cgi-bin&gt;
+                                SSLOptions +StdEnvVars
+&lt;/Directory&gt;
 
                 #   SSL Protocol Adjustments:
                 #   The safe and default but still SSL/TLS standard compliant shutdown
@@ -140,8 +156,30 @@ Alias /phpmyadmin /usr/share/phpmyadmin
                 #               nokeepalive ssl-unclean-shutdown \
                 #               downgrade-1.0 force-response-1.0
 
-        </VirtualHost>
-</IfModule>
-
+&lt;/VirtualHost&gt;
 # vim: syntax=apache ts=4 sw=4 sts=4 sr noet
 </pre>
+
+Für diese Konfiguration wird ein vorhandenes Zertifikat zur Verschlüsselung benötigt. Sie können auch eines von Let's Encrypt nutzen. Damit wird dann die Strecke Server - Client verschlüsselt. Gemäß DS GVO ist dies zwingend erforderlich.
+
+## Schritt 2 Datenbank Grundinstallation
+PX-Admin benutzt die ADO-DB Schnittstelle. Bedenken Sie, dass PX-Admin seit 2008 existiert. Heute würden die mysqli-php Pakete vollkommen ausreichen. Damit PX-Admin läuft, muss `libphp-adodb` installiert sein:
+
+`# apt install libphp-adodb`
+
+Initiale Datenbank installieren:
+
+$ mysql -u root -p < px-admin-init-db.sql
+
+Zugang: 
+Benutzername: px_admin
+Passwort:     px_admin
+
+Danach sollte ein Browser (Mozilla Firefox oder Chromium) mit
+
+`http://myhostname/Praxis`
+
+die Anmeldemaske zeigen.
+
+
+

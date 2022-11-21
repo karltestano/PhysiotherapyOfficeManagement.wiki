@@ -40,6 +40,8 @@ Durch
 
 werden alle notwendigen Pakete (einschl. Apache2) installiert und konfiguriert. Bei der Frage des Install-Porgrammes nach Konfiguration des Passwortes bitte "Nein" antworten.
 
+Nun hat man einen lauffähigen LAMP-Server :-)
+
 
 
 

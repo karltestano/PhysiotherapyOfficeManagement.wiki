@@ -17,6 +17,7 @@ Natürlich lässt sich so ein System nur erstellen, weil viele andere Entwickler
   - Darkflib/php-qrcode 
   - mikehaertl/phpwkhtmltopdf
   - Auth.php Julio César Carrascal Urquijo 
+  - php-imagick ( + imagemagick-6-common)
 
 - Javascript Erweiterungen/Module
   - mozilla/pdf.js
